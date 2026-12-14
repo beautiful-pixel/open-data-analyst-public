@@ -11,7 +11,7 @@ datasets, prepares the data and presents the available results.
 
 See Open Data Analyst in action in this short demo (about one minute):
 
-[Watch the demo](docs/assets/demo.mp4)
+[Watch the demo](https://www.youtube.com/watch?v=jkjTtw_cSz8)
 
 ## What you can do
 
