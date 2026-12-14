@@ -73,7 +73,7 @@ being used for important decisions.
 
 Technical documentation is available for contributors and developers:
 
--   [System architecture](architecture.md) --- application components
+-   [System architecture](docs/architecture.md) --- application components
     and how they interact.
--   [Analysis workflow](workflow.md) --- how a natural-language request
+-   [Analysis workflow](docs/workflow.md) --- how a natural-language request
     is processed into an analysis.
